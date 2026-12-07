@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "rodadas": {
+      "type": "stdio",
+      "command": "python",
+      "args": [
+        "rodadas_mcp.py"
+      ],
+      "env": {}
+    }
+  }
+}

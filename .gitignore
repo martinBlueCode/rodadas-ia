@@ -1,0 +1,22 @@
+# Archivos que NO se suben a GitHub
+
+# Configuración personal de Claude Code (en cualquier carpeta)
+**/.claude/settings.local.json
+CLAUDE.md
+
+# Archivos temporales de Python y entorno virtual
+__pycache__/
+*.pyc
+.venv/
+
+# Secretos (claves y contraseñas)
+.streamlit/secrets.toml
+secrets.toml
+.env
+.env.*
+*.pem
+*.key
+
+# Copias y capturas que solo sirven en esta computadora
+respaldo_chat/
+.playwright-mcp/

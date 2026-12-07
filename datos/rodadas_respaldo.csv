@@ -1,0 +1,219 @@
+fecha,ruta,tipo,km,desnivel_m,tiempo,velocidad_promedio_kmh
+2026-01-01,Recuperacion en el parque,Urbana,78.7,290,03:43:00,21.2
+2026-01-02,Subida al Cerro,Cerro,89.3,1460,04:47:00,18.7
+2026-01-03,Subida al Cerro,Cerro,66.3,1075,03:29:00,19.0
+2026-01-06,Circuito urbano,Urbana,69.3,380,02:40:00,26.0
+2026-01-07,Carretera libre,Urbana,83.7,740,03:22:00,24.9
+2026-01-08,Carretera libre,Urbana,66.2,525,02:44:00,24.2
+2026-01-10,Subida al Cerro,Cerro,46.7,765,02:21:00,19.9
+2026-01-12,Subida al Cerro,Cerro,93.4,1500,05:01:00,18.6
+2026-01-14,Subida al Cerro,Cerro,55.9,870,02:49:00,19.8
+2026-01-16,Subida al Cerro,Cerro,35.9,555,01:48:00,19.9
+2026-01-19,Circuito urbano,Urbana,35.3,210,01:21:00,26.1
+2026-01-20,Subida al Cerro,Cerro,51.9,855,02:40:00,19.5
+2026-01-23,Subida al Cerro,Cerro,95.8,1560,05:04:00,18.9
+2026-01-27,Recuperacion en el parque,Urbana,67.4,270,03:11:00,21.2
+2026-01-30,Ruta a la presa,Urbana,72.2,625,02:56:00,24.6
+2026-01-31,Recuperacion en el parque,Urbana,58.1,205,02:43:00,21.4
+2026-02-01,Subida al Cerro,Cerro,66.6,1055,03:20:00,20.0
+2026-02-02,Recuperacion en el parque,Urbana,63.1,235,02:54:00,21.8
+2026-02-04,Ruta a la presa,Urbana,77.2,690,03:07:00,24.8
+2026-02-05,Subida al Cerro,Cerro,35.3,560,01:46:00,20.0
+2026-02-07,Subida al Cerro,Cerro,46.2,730,02:16:00,20.4
+2026-02-08,Subida al Cerro,Cerro,38.2,615,01:53:00,20.3
+2026-02-09,Circuito urbano,Urbana,37.9,230,01:29:00,25.6
+2026-02-13,Circuito urbano,Urbana,61.1,310,02:23:00,25.6
+2026-02-14,Subida al Cerro,Cerro,77.3,1255,03:56:00,19.7
+2026-02-16,Recuperacion en el parque,Urbana,68.3,240,03:07:00,21.9
+2026-02-17,Ruta a la presa,Urbana,89.5,805,03:42:00,24.2
+2026-02-20,Circuito urbano,Urbana,99.5,535,03:46:00,26.4
+2026-02-22,Subida al Cerro,Cerro,96.8,1515,05:04:00,19.1
+2026-02-25,Subida al Cerro,Cerro,42.7,675,02:06:00,20.3
+2026-02-28,Subida al Cerro,Cerro,82.9,1335,04:13:00,19.7
+2026-03-01,Subida al Cerro,Cerro,93.8,1545,04:54:00,19.1
+2026-03-02,Circuito urbano,Urbana,52.0,305,01:59:00,26.2
+2026-03-03,Carretera libre,Urbana,82.3,775,03:21:00,24.6
+2026-03-05,Recuperacion en el parque,Urbana,45.5,185,02:05:00,21.8
+2026-03-06,Circuito urbano,Urbana,57.9,295,02:15:00,25.7
+2026-03-07,Subida al Cerro,Cerro,63.3,1015,03:12:00,19.8
+2026-03-10,Subida al Cerro,Cerro,61.2,965,03:03:00,20.1
+2026-03-11,Circuito urbano,Urbana,50.0,255,01:55:00,26.1
+2026-03-12,Subida al Cerro,Cerro,49.4,780,02:27:00,20.2
+2026-03-13,Subida al Cerro,Cerro,69.0,1085,03:31:00,19.6
+2026-03-15,Subida al Cerro,Cerro,65.6,1075,03:15:00,20.2
+2026-03-16,Subida al Cerro,Cerro,72.5,1135,03:35:00,20.2
+2026-03-20,Circuito urbano,Urbana,77.6,420,02:57:00,26.3
+2026-03-21,Subida al Cerro,Cerro,93.3,1525,04:46:00,19.6
+2026-03-23,Circuito urbano,Urbana,91.1,505,03:26:00,26.5
+2026-03-25,Circuito urbano,Urbana,71.5,400,02:41:00,26.6
+2026-03-29,Subida al Cerro,Cerro,42.4,665,02:05:00,20.4
+2026-03-30,Circuito urbano,Urbana,95.5,525,03:40:00,26.0
+2026-03-31,Circuito urbano,Urbana,40.1,210,01:33:00,25.9
+2026-04-02,Subida al Cerro,Cerro,74.3,1160,03:41:00,20.2
+2026-04-03,Subida al Cerro,Cerro,38.9,610,01:54:00,20.5
+2026-04-04,Subida al Cerro,Cerro,65.9,1085,03:13:00,20.5
+2026-04-09,Subida al Cerro,Cerro,38.9,640,01:52:00,20.8
+2026-04-10,Recuperacion en el parque,Urbana,63.7,240,02:53:00,22.1
+2026-04-11,Subida al Cerro,Cerro,40.3,655,01:55:00,21.0
+2026-04-12,Subida al Cerro,Cerro,62.7,975,03:09:00,19.9
+2026-04-14,Circuito urbano,Urbana,62.7,365,02:24:00,26.1
+2026-04-15,Carretera libre,Urbana,35.6,325,01:27:00,24.6
+2026-04-17,Recuperacion en el parque,Urbana,48.7,165,02:17:00,21.3
+2026-04-18,Subida al Cerro,Cerro,98.2,1605,04:55:00,20.0
+2026-04-19,Circuito urbano,Urbana,86.5,435,03:18:00,26.2
+2026-04-22,Recuperacion en el parque,Urbana,80.8,320,03:39:00,22.1
+2026-04-23,Circuito urbano,Urbana,96.7,485,03:43:00,26.0
+2026-04-24,Circuito urbano,Urbana,54.8,315,02:06:00,26.1
+2026-04-25,Subida al Cerro,Cerro,86.5,1355,04:16:00,20.3
+2026-04-27,Subida al Cerro,Cerro,97.2,1575,04:58:00,19.6
+2026-04-28,Circuito urbano,Urbana,98.2,580,03:39:00,26.9
+2026-04-30,Subida al Cerro,Cerro,87.4,1405,04:28:00,19.6
+2026-05-01,Recuperacion en el parque,Urbana,93.8,370,04:20:00,21.6
+2026-05-04,Circuito urbano,Urbana,84.5,445,03:11:00,26.5
+2026-05-07,Subida al Cerro,Cerro,43.6,690,02:07:00,20.6
+2026-05-10,Subida al Cerro,Cerro,48.7,805,02:21:00,20.7
+2026-05-12,Circuito urbano,Urbana,62.1,350,02:21:00,26.4
+2026-05-13,Circuito urbano,Urbana,58.3,295,02:11:00,26.7
+2026-05-14,Ruta a la presa,Urbana,95.0,970,03:54:00,24.4
+2026-05-16,Subida al Cerro,Cerro,48.0,745,02:17:00,21.0
+2026-05-17,Subida al Cerro,Cerro,53.6,860,02:35:00,20.7
+2026-05-21,Subida al Cerro,Cerro,36.3,580,01:43:00,21.1
+2026-05-22,Subida al Cerro,Cerro,84.8,1340,04:14:00,20.0
+2026-05-23,Subida al Cerro,Cerro,57.8,905,02:47:00,20.8
+2026-05-24,Subida al Cerro,Cerro,99.4,1600,05:02:00,19.7
+2026-05-25,Ruta a la presa,Urbana,71.6,645,02:55:00,24.5
+2026-05-28,Recuperacion en el parque,Urbana,60.8,225,02:46:00,22.0
+2026-05-30,Subida al Cerro,Cerro,47.4,770,02:16:00,20.9
+2026-06-01,Circuito urbano,Urbana,78.7,405,02:58:00,26.5
+2026-06-05,Ruta a la presa,Urbana,60.9,595,02:29:00,24.5
+2026-06-06,Subida al Cerro,Cerro,73.6,1205,03:39:00,20.2
+2026-06-07,Circuito urbano,Urbana,75.0,390,02:49:00,26.6
+2026-06-10,Carretera libre,Urbana,56.5,535,02:14:00,25.3
+2026-06-11,Ruta a la presa,Urbana,74.9,670,02:57:00,25.4
+2026-06-12,Ruta a la presa,Urbana,62.4,630,02:28:00,25.3
+2026-06-13,Subida al Cerro,Cerro,94.6,1480,04:38:00,20.4
+2026-06-14,Subida al Cerro,Cerro,100.0,1640,04:58:00,20.1
+2026-06-15,Circuito urbano,Urbana,81.2,465,03:00:00,27.1
+2026-06-16,Subida al Cerro,Cerro,60.4,975,02:55:00,20.7
+2026-06-17,Subida al Cerro,Cerro,35.8,565,01:42:00,21.1
+2026-06-18,Subida al Cerro,Cerro,92.5,1435,04:30:00,20.6
+2026-06-19,Subida al Cerro,Cerro,61.0,970,02:58:00,20.6
+2026-06-22,Subida al Cerro,Cerro,37.0,605,01:46:00,20.9
+2026-06-23,Circuito urbano,Urbana,87.3,445,03:12:00,27.3
+2026-06-25,Circuito urbano,Urbana,55.8,290,02:05:00,26.8
+2026-06-27,Subida al Cerro,Cerro,90.8,1495,04:23:00,20.7
+2026-06-28,Subida al Cerro,Cerro,68.1,1085,03:18:00,20.6
+2026-06-29,Circuito urbano,Urbana,43.2,255,01:35:00,27.3
+2026-06-30,Subida al Cerro,Cerro,69.7,1090,03:20:00,20.9
+2026-07-01,Recuperacion en el parque,Urbana,58.5,205,02:37:00,22.4
+2026-07-02,Circuito urbano,Urbana,42.2,230,01:35:00,26.7
+2026-07-05,Subida al Cerro,Cerro,45.7,730,02:09:00,21.3
+2026-07-06,Recuperacion en el parque,Urbana,39.9,160,01:51:00,21.6
+2026-07-07,Recuperacion en el parque,Urbana,43.1,170,01:57:00,22.1
+2026-07-09,Subida al Cerro,Cerro,95.2,1525,04:37:00,20.6
+2026-07-10,Subida al Cerro,Cerro,64.5,1030,03:04:00,21.0
+2026-07-11,Subida al Cerro,Cerro,93.0,1495,04:29:00,20.7
+2026-07-13,Circuito urbano,Urbana,82.7,465,03:06:00,26.7
+2026-07-17,Subida al Cerro,Cerro,97.2,1555,04:51:00,20.0
+2026-07-18,Subida al Cerro,Cerro,67.9,1085,03:16:00,20.8
+2026-07-20,Circuito urbano,Urbana,76.4,405,02:49:00,27.1
+2026-07-21,Ruta a la presa,Urbana,68.3,610,02:46:00,24.7
+2026-07-22,Circuito urbano,Urbana,76.2,435,02:51:00,26.7
+2026-07-25,Subida al Cerro,Cerro,58.4,930,02:48:00,20.9
+2026-07-26,Subida al Cerro,Cerro,56.5,920,02:43:00,20.8
+2026-07-28,Subida al Cerro,Cerro,70.3,1145,03:25:00,20.6
+2026-07-29,Subida al Cerro,Cerro,77.7,1250,03:43:00,20.9
+2026-07-30,Circuito urbano,Urbana,70.7,415,02:36:00,27.2
+2026-08-02,Subida al Cerro,Cerro,70.7,1100,03:23:00,20.9
+2026-08-05,Subida al Cerro,Cerro,57.9,935,02:43:00,21.3
+2026-08-06,Circuito urbano,Urbana,78.7,430,02:54:00,27.1
+2026-08-09,Subida al Cerro,Cerro,75.3,1170,03:39:00,20.6
+2026-08-10,Circuito urbano,Urbana,76.0,400,02:47:00,27.3
+2026-08-12,Carretera libre,Urbana,97.6,850,03:55:00,24.9
+2026-08-13,Recuperacion en el parque,Urbana,74.2,285,03:22:00,22.0
+2026-08-15,Subida al Cerro,Cerro,61.9,1005,02:53:00,21.5
+2026-08-16,Carretera libre,Urbana,36.6,295,01:26:00,25.5
+2026-08-18,Recuperacion en el parque,Urbana,72.3,285,03:16:00,22.1
+2026-08-19,Subida al Cerro,Cerro,78.5,1250,03:46:00,20.8
+2026-08-21,Circuito urbano,Urbana,70.4,415,02:35:00,27.3
+2026-08-23,Subida al Cerro,Cerro,70.7,1160,03:20:00,21.2
+2026-08-25,Subida al Cerro,Cerro,41.2,645,01:55:00,21.5
+2026-08-26,Subida al Cerro,Cerro,84.5,1375,04:00:00,21.1
+2026-08-27,Subida al Cerro,Cerro,97.4,1595,04:42:00,20.7
+2026-08-28,Subida al Cerro,Cerro,71.5,1130,03:22:00,21.2
+2026-08-31,Subida al Cerro,Cerro,48.5,775,02:17:00,21.2
+2026-09-01,Subida al Cerro,Cerro,91.8,1490,04:28:00,20.6
+2026-09-02,Circuito urbano,Urbana,44.4,265,01:39:00,26.9
+2026-09-04,Subida al Cerro,Cerro,76.0,1195,03:34:00,21.3
+2026-09-05,Subida al Cerro,Cerro,43.0,695,01:58:00,21.9
+2026-09-07,Ruta a la presa,Urbana,75.0,650,03:00:00,25.0
+2026-09-08,Circuito urbano,Urbana,48.4,285,01:47:00,27.1
+2026-09-09,Subida al Cerro,Cerro,80.2,1245,03:48:00,21.1
+2026-09-10,Subida al Cerro,Cerro,86.3,1370,04:10:00,20.7
+2026-09-13,Subida al Cerro,Cerro,47.0,765,02:10:00,21.7
+2026-09-14,Subida al Cerro,Cerro,94.7,1550,04:34:00,20.7
+2026-09-15,Circuito urbano,Urbana,67.4,355,02:26:00,27.7
+2026-09-18,Recuperacion en el parque,Urbana,83.1,280,03:45:00,22.2
+2026-09-19,Subida al Cerro,Cerro,72.5,1125,03:24:00,21.3
+2026-09-21,Subida al Cerro,Cerro,97.8,1565,04:45:00,20.6
+2026-09-22,Circuito urbano,Urbana,85.6,475,03:07:00,27.5
+2026-09-23,Subida al Cerro,Cerro,49.3,770,02:16:00,21.8
+2026-09-28,Carretera libre,Urbana,61.5,585,02:29:00,24.8
+2026-09-29,Subida al Cerro,Cerro,37.4,610,01:41:00,22.2
+2026-10-01,Recuperacion en el parque,Urbana,37.9,145,01:44:00,21.9
+2026-10-02,Subida al Cerro,Cerro,36.6,605,01:41:00,21.7
+2026-10-04,Subida al Cerro,Cerro,37.9,605,01:42:00,22.3
+2026-10-05,Subida al Cerro,Cerro,60.5,995,02:47:00,21.7
+2026-10-06,Circuito urbano,Urbana,70.9,420,02:32:00,28.0
+2026-10-08,Subida al Cerro,Cerro,42.9,685,01:57:00,22.0
+2026-10-09,Recuperacion en el parque,Urbana,94.3,355,04:16:00,22.1
+2026-10-11,Subida al Cerro,Cerro,38.4,615,01:44:00,22.2
+2026-10-13,Circuito urbano,Urbana,97.3,510,03:32:00,27.5
+2026-10-14,Recuperacion en el parque,Urbana,51.5,190,02:21:00,21.9
+2026-10-16,Recuperacion en el parque,Urbana,91.8,355,04:09:00,22.1
+2026-10-17,Subida al Cerro,Cerro,60.5,975,02:49:00,21.5
+2026-10-18,Subida al Cerro,Cerro,90.5,1435,04:15:00,21.3
+2026-10-19,Subida al Cerro,Cerro,92.3,1435,04:26:00,20.8
+2026-10-20,Subida al Cerro,Cerro,35.8,575,01:37:00,22.1
+2026-10-22,Subida al Cerro,Cerro,54.4,885,02:31:00,21.6
+2026-10-27,Circuito urbano,Urbana,71.0,390,02:32:00,28.0
+2026-10-28,Subida al Cerro,Cerro,61.1,990,02:48:00,21.8
+2026-10-31,Subida al Cerro,Cerro,45.5,730,02:01:00,22.6
+2026-11-01,Subida al Cerro,Cerro,94.7,1550,04:24:00,21.5
+2026-11-02,Circuito urbano,Urbana,52.1,290,01:52:00,27.9
+2026-11-03,Subida al Cerro,Cerro,52.7,820,02:22:00,22.3
+2026-11-04,Circuito urbano,Urbana,64.9,385,02:19:00,28.0
+2026-11-05,Recuperacion en el parque,Urbana,93.1,350,04:12:00,22.2
+2026-11-06,Carretera libre,Urbana,60.5,565,02:23:00,25.4
+2026-11-09,Circuito urbano,Urbana,38.9,210,01:23:00,28.1
+2026-11-14,Ruta a la presa,Urbana,72.6,635,02:50:00,25.6
+2026-11-15,Subida al Cerro,Cerro,68.3,1060,03:08:00,21.8
+2026-11-16,Subida al Cerro,Cerro,67.3,1105,03:06:00,21.7
+2026-11-18,Carretera libre,Urbana,46.6,385,01:49:00,25.7
+2026-11-19,Circuito urbano,Urbana,58.1,295,02:07:00,27.4
+2026-11-20,Circuito urbano,Urbana,79.4,460,02:52:00,27.7
+2026-11-23,Ruta a la presa,Urbana,90.6,760,03:32:00,25.6
+2026-11-24,Circuito urbano,Urbana,39.0,215,01:23:00,28.2
+2026-11-25,Recuperacion en el parque,Urbana,74.6,300,03:17:00,22.7
+2026-11-28,Subida al Cerro,Cerro,59.2,935,02:41:00,22.1
+2026-11-30,Subida al Cerro,Cerro,95.7,1510,04:25:00,21.7
+2026-12-01,Subida al Cerro,Cerro,97.9,1560,04:36:00,21.3
+2026-12-04,Circuito urbano,Urbana,71.5,395,02:33:00,28.0
+2026-12-06,Subida al Cerro,Cerro,65.6,1035,02:58:00,22.1
+2026-12-07,Subida al Cerro,Cerro,35.4,555,01:34:00,22.6
+2026-12-09,Recuperacion en el parque,Urbana,94.9,370,04:09:00,22.9
+2026-12-11,Circuito urbano,Urbana,38.9,205,01:24:00,27.8
+2026-12-12,Subida al Cerro,Cerro,84.9,1390,03:53:00,21.9
+2026-12-16,Circuito urbano,Urbana,74.1,415,02:39:00,28.0
+2026-12-18,Circuito urbano,Urbana,73.2,440,02:37:00,28.0
+2026-12-19,Circuito urbano,Urbana,41.9,215,01:31:00,27.6
+2026-12-20,Subida al Cerro,Cerro,62.0,965,02:48:00,22.1
+2026-12-23,Circuito urbano,Urbana,56.6,315,02:02:00,27.8
+2026-12-24,Recuperacion en el parque,Urbana,70.2,280,03:07:00,22.5
+2026-12-25,Recuperacion en el parque,Urbana,82.1,285,03:36:00,22.8
+2026-12-26,Subida al Cerro,Cerro,86.4,1420,04:02:00,21.4
+2026-12-27,Subida al Cerro,Cerro,75.6,1235,03:29:00,21.7
+2026-12-28,Subida al Cerro,Cerro,42.3,685,01:53:00,22.5
+2026-12-29,Circuito urbano,Urbana,78.3,450,02:45:00,28.5
+2026-12-30,Circuito urbano,Urbana,93.7,465,03:22:00,27.8
+2026-12-31,Circuito urbano,Urbana,43.1,250,01:31:00,28.4

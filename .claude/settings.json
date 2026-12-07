@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "deny": [
+      "Edit(./datos/rodadas.csv)",
+      "Write(./datos/rodadas.csv)"
+    ]
+  },
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Edit|Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python \"$CLAUDE_PROJECT_DIR/.claude/hooks/revisar_sintaxis.py\"",
+            "timeout": 30,
+            "statusMessage": "Revisando sintaxis de Python..."
+          }
+        ]
+      }
+    ]
+  }
+}
