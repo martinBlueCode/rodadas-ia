@@ -20,3 +20,10 @@ secrets.toml
 # Copias y capturas que solo sirven en esta computadora
 respaldo_chat/
 .playwright-mcp/
+
+# Cosas que la app web no usa (se quedan solo en esta computadora)
+datos/rodadas_respaldo.csv
+fichas/
+graficas/
+scripts/grafica_km_mes.py
+scripts/grafica_desnivel_mes.py

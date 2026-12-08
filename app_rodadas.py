@@ -48,12 +48,69 @@ def fecha_corta(d, con_año=True):
     return f"{texto} {d.year}" if con_año else texto
 
 
+# ---------------------------------------------------------------- Datos: Supabase o CSV de respaldo
+CSV_RODADAS = RAIZ / "datos" / "rodadas.csv"
+COLUMNAS = ["fecha", "ruta", "tipo", "km", "desnivel_m", "tiempo", "velocidad_promedio_kmh", "gpx"]
+MINUTOS_CACHE_SUPABASE = 5
+
+
+def conexion_supabase(secretos):
+    """(url, clave) de la sección [connections.supabase] de secrets.toml (nombres SUPABASE_URL y
+    SUPABASE_KEY, o url y key), o None si no está."""
+    grupo = secretos.get("connections", {}).get("supabase", {})
+    url = grupo.get("SUPABASE_URL") or grupo.get("url")
+    clave = grupo.get("SUPABASE_KEY") or grupo.get("key")
+    return (url, clave) if url and clave else None
+
+
+@st.cache_data(ttl=MINUTOS_CACHE_SUPABASE * 60, show_spinner="Cargando rodadas…")
+def leer_supabase(url, clave):
+    """(tabla `rodadas` de Supabase, None) o (None, motivo). El fallo también se guarda en caché, para que
+    cada clic no vuelva a esperar a un servidor caído. El motivo nunca incluye la URL ni la clave."""
+    try:
+        from supabase import ClientOptions, create_client
+
+        cliente = create_client(url, clave, options=ClientOptions(postgrest_client_timeout=10))
+        filas = cliente.table("rodadas").select(",".join(COLUMNAS)).order("fecha").execute().data
+        if not filas:
+            return None, "la tabla rodadas está vacía o no permite leerla"
+        df = pd.DataFrame(filas, columns=COLUMNAS)
+        df["fecha"] = pd.to_datetime(df["fecha"])
+        return df.astype({"km": float, "desnivel_m": int, "velocidad_promedio_kmh": float}), None
+    except Exception as error:  # sin internet, clave o URL mal escritas, tabla inexistente…
+        return None, f"error {getattr(error, 'code', None) or type(error).__name__}"
+
+
 @st.cache_data
-def leer_rodadas(hoy, modificado=None):
-    """Rodadas del CSV hasta `hoy` inclusive. Regla: nunca hay rodadas después de hoy, así que las de
-    fecha futura se ignoran (el CSV no se toca). `hoy` y la fecha de modificación del CSV son parámetros
-    para que el caché se renueve cada día y cada vez que el CSV cambie."""
-    df = pd.read_csv(RAIZ / "datos" / "rodadas.csv", parse_dates=["fecha"])
+def leer_csv(modificado):
+    """El CSV de respaldo. `modificado` renueva el caché cada vez que el archivo cambie."""
+    return pd.read_csv(CSV_RODADAS, parse_dates=["fecha"])
+
+
+def datos_de_rodadas(hoy):
+    """(rodadas, de dónde salieron, aviso). Se leen de Supabase si secrets.toml trae la conexión; sin
+    secrets.toml, del CSV. Si hay conexión pero falla, también del CSV, con un aviso."""
+    try:
+        secretos = st.secrets.to_dict()
+    except FileNotFoundError:  # no hay secrets.toml
+        secretos = None
+    aviso = None
+    if secretos is not None:
+        conexion = conexion_supabase(secretos)
+        if conexion is None:
+            aviso = "secrets.toml no tiene [connections.supabase] con SUPABASE_URL y SUPABASE_KEY"
+        else:
+            df, aviso = leer_supabase(*conexion)
+            if df is not None and (df["fecha"] <= hoy).any():
+                return df, "Supabase", None
+            aviso = aviso or "Supabase no tiene rodadas hasta hoy"
+    return leer_csv(CSV_RODADAS.stat().st_mtime), "archivo CSV (respaldo)", aviso
+
+
+def leer_rodadas(hoy):
+    """(rodadas hasta `hoy` inclusive, origen, aviso). Regla: nunca hay rodadas después de hoy, así que
+    las de fecha futura se ignoran vengan de donde vengan (la tabla y el CSV no se tocan)."""
+    df, origen, aviso = datos_de_rodadas(hoy)
     df = df[df["fecha"] <= hoy]
     df = df.sort_values("fecha").reset_index(drop=True)
     df["mes"] = df["fecha"].dt.month
@@ -62,7 +119,7 @@ def leer_rodadas(hoy, modificado=None):
     # Semana dentro del mes: la 1ª es la que contiene el día 1 (aunque empiece en el mes anterior)
     dia1 = df["fecha"] - pd.to_timedelta(df["fecha"].dt.day - 1, unit="D")
     df["sem_mes"] = (df["semana"] - (dia1 - pd.to_timedelta(dia1.dt.weekday, unit="D"))).dt.days // 7 + 1
-    return df
+    return df, origen, aviso
 
 
 def tema_actual():
@@ -500,6 +557,9 @@ Un tablero interactivo para explorar un año de rodadas en bicicleta por la Ciud
 - Son **datos de ejemplo** hechos por un generador que cumple reglas realistas: de 3 a 7 rodadas por
   semana (máximo una por día), al menos una subida al cerro cada semana y rodadas de 35 a 100 km.
   Nunca se muestran rodadas con fecha posterior a hoy.
+- Las rodadas se guardan en una base de datos **Supabase** (PostgreSQL) donde los visitantes solo pueden
+  leer; si no está disponible, la app usa una copia en un archivo CSV. Abajo de los filtros dice cuál se
+  está usando.
 {texto_rutas}- Cada fila tiene: fecha, ruta, tipo (Cerro o Urbana), km, desnivel, tiempo, velocidad promedio y el
   archivo GPX de su ruta.
 
@@ -530,7 +590,7 @@ Un tablero interactivo para explorar un año de rodadas en bicicleta por la Ciud
   rodada de las semanas que elegiste en la gráfica, con sus días y totales.
 
 ### 🛠️ Cómo está hecha
-Python · pandas · Streamlit · Plotly (gráficas interactivas y mapa) · una ruta GPX por rodada,
+Python · pandas · Streamlit · Supabase (base de datos) · Plotly (gráficas interactivas y mapa) · una ruta GPX por rodada,
 trazada con OSRM y con altitud de AWS Terrain Tiles · reglas de los datos validadas automáticamente.
 """)
 
@@ -574,7 +634,7 @@ def estilo_pestanas():
 estilo_pestanas()
 # "Hoy" es el de la Ciudad de México: el servidor de Streamlit Cloud usa otra zona horaria
 hoy = pd.Timestamp.now(tz="America/Mexico_City").tz_localize(None).normalize()
-rodadas = leer_rodadas(hoy, (RAIZ / "datos" / "rodadas.csv").stat().st_mtime)
+rodadas, origen, aviso = leer_rodadas(hoy)
 
 st.sidebar.header("Filtros")
 # Meses: 12 botones (st.pills) que se seleccionan y deseleccionan con un clic, uno o varios, y un botón
@@ -597,6 +657,7 @@ st.sidebar.button("Deseleccionar todos" if todos else "Seleccionar todos", on_cl
                   width="stretch")
 tipos_elegidos =st.sidebar.pills("Tipo", ["Urbana", "Cerro"], selection_mode="multi", default=["Urbana", "Cerro"],
                                   format_func=lambda t: f"{ICONO_TIPO[t]} {t}", width="stretch")
+st.sidebar.caption(f"Datos: {origen}" + (f" · {aviso}." if aviso else ""))
 
 filtradas = rodadas[rodadas["mes"].isin(meses_elegidos) & rodadas["tipo"].isin(tipos_elegidos)]
 
