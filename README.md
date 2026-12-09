@@ -17,8 +17,29 @@ App web para explorar un año de rodadas en bicicleta por la Ciudad de México y
 
 ## Ver la app
 
-- **Enlace a la app:** _pendiente (capítulo 6)_
-- **Capturas:** _pendiente (capítulo 6)_
+👉 **<https://rodadas-martinblue.streamlit.app/>**
+
+Si nadie la ha usado en un rato, Streamlit puede tardar unos segundos en despertarla.
+
+### Resumen
+
+![Resumen del año y kilómetros por mes](docs/capturas/resumen.png)
+
+### Mapa
+
+![Mapa con las rutas de un mes](docs/capturas/mapa.png)
+
+### Una rodada
+
+![Una rodada con su recorrido y perfil de altura](docs/capturas/una-rodada.png)
+
+### Logros
+
+![Récords, meta del año y rachas](docs/capturas/logros.png)
+
+### En el celular
+
+<img src="docs/capturas/celular.png" alt="La app en un celular" width="320">
 
 ## Cómo usarla
 
