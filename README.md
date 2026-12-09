@@ -22,8 +22,8 @@ App web para explorar un año de rodadas en bicicleta por la Ciudad de México y
 
 ## Cómo usarla
 
-1. Al abrir se muestra el mes actual, con rodadas Urbanas y de Cerro.
-2. En los filtros de la izquierda (en celular, botón **»**) elige otros meses o el tipo de rodada.
+1. Al abrir se muestra todo el año, con rodadas Urbanas y de Cerro.
+2. En los filtros de la izquierda (en celular, botón **»**) elige los meses o el tipo de rodada.
 3. Recorre las pestañas. En las gráficas, haz clic en una semana para ver sus rodadas.
 4. El botón **ℹ️ Acerca de esta app** explica cada sección.
 
@@ -40,5 +40,5 @@ Se abre en <http://localhost:8501>.
 
 ## Hecha con
 
-Python, pandas, Streamlit y Plotly. Rutas trazadas con OSRM, altitud de AWS Terrain Tiles y mapa
-© colaboradores de OpenStreetMap © CARTO.
+Python, pandas, Streamlit, Plotly y Supabase (base de datos), con Claude Code. Rutas trazadas con OSRM,
+altitud de AWS Terrain Tiles y mapa © colaboradores de OpenStreetMap © CARTO.

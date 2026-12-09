@@ -557,16 +557,17 @@ Un tablero interactivo para explorar un año de rodadas en bicicleta por la Ciud
 - Son **datos de ejemplo** hechos por un generador que cumple reglas realistas: de 3 a 7 rodadas por
   semana (máximo una por día), al menos una subida al cerro cada semana y rodadas de 35 a 100 km.
   Nunca se muestran rodadas con fecha posterior a hoy.
-- Las rodadas se guardan en una base de datos **Supabase** (PostgreSQL) donde los visitantes solo pueden
-  leer; si no está disponible, la app usa una copia en un archivo CSV. Abajo de los filtros dice cuál se
-  está usando.
+- **Los datos viven en Supabase**, una base de datos PostgreSQL en la nube donde los visitantes solo
+  pueden leer; si no está disponible, la app usa una copia en un archivo CSV. Abajo de los filtros dice
+  cuál se está usando.
 {texto_rutas}- Cada fila tiene: fecha, ruta, tipo (Cerro o Urbana), km, desnivel, tiempo, velocidad promedio y el
   archivo GPX de su ruta.
 
 ### 🧭 Cómo usarla (1 minuto)
-1. **Filtros** (barra lateral izquierda; en celular se abre con **»**): al entrar se ve el mes actual, con
-   rodadas 🔵 Urbanas y 🟠 de Cerro. Haz clic en los botones de los meses para sumar o quitar (*Seleccionar
-   todos* muestra el año completo) y en Urbana o Cerro para elegir el tipo; todo se actualiza al instante.
+1. **Filtros** (barra lateral izquierda; en celular se abre con **»**): al entrar se ve todo el año, con
+   rodadas 🔵 Urbanas y 🟠 de Cerro. Haz clic en los botones de los meses para quitarlos o sumarlos
+   (*Deseleccionar todos* sirve para empezar de cero y elegir solo los que quieras) y en Urbana o Cerro
+   para elegir el tipo; todo se actualiza al instante.
 2. **Pestañas** *Km por mes*, *Desnivel por mes* y *Mapa*: pasa el mouse sobre una semana o una
    ruta para ver su detalle. **Haz clic en una semana** de una columna (Shift + clic para sumar más)
    y abajo aparece la tabla con sus rodadas; doble clic en un espacio vacío de la gráfica quita la
@@ -590,8 +591,11 @@ Un tablero interactivo para explorar un año de rodadas en bicicleta por la Ciud
   rodada de las semanas que elegiste en la gráfica, con sus días y totales.
 
 ### 🛠️ Cómo está hecha
-Python · pandas · Streamlit · Supabase (base de datos) · Plotly (gráficas interactivas y mapa) · una ruta GPX por rodada,
-trazada con OSRM y con altitud de AWS Terrain Tiles · reglas de los datos validadas automáticamente.
+La hice con **Claude Code**, el asistente de programación de Anthropic. Los datos viven en **Supabase** y
+está publicada en **Streamlit Cloud**.
+
+Python · pandas · Streamlit · Plotly (gráficas interactivas y mapa) · una ruta GPX por rodada, trazada con
+OSRM y con altitud de AWS Terrain Tiles · reglas de los datos validadas automáticamente.
 """)
 
 
@@ -638,7 +642,7 @@ rodadas, origen, aviso = leer_rodadas(hoy)
 
 st.sidebar.header("Filtros")
 # Meses: 12 botones (st.pills) que se seleccionan y deseleccionan con un clic, uno o varios, y un botón
-# que selecciona o deselecciona todos. Empieza en el mes actual.
+# que selecciona o deselecciona todos. Empieza con todo el año.
 TODOS_LOS_MESES = list(range(1, 13))
 
 
@@ -648,7 +652,7 @@ def alternar_meses():
     s.meses = [] if len(s.meses) == len(TODOS_LOS_MESES) else list(TODOS_LOS_MESES)
 
 
-st.session_state.setdefault("meses", [int(rodadas["mes"].max())])  # el mes de la última rodada hasta hoy
+st.session_state.setdefault("meses", list(TODOS_LOS_MESES))
 meses_elegidos = st.sidebar.pills("Mes", TODOS_LOS_MESES, selection_mode="multi", key="meses",
                                   format_func=lambda m: MESES[m - 1], width="stretch",
                                   help="Clic en un mes para elegirlo o quitarlo; puedes elegir varios.")
